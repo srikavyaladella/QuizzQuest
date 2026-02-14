@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvCongo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🐷WELL DONE!!🥳"
+        android:textSize="24dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp">
+    </TextView>
+
+    <TextView
+        android:id="@+id/tvScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SCORE = "
+        android:textSize="24dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp">
+    </TextView>
+
+    <Button
+        android:id="@+id/btnRetry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RETRY QUIZ"
+        android:padding="12dp">
+
+    </Button>
+</LinearLayout>
